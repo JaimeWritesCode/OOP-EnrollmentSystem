@@ -3,36 +3,39 @@ import org.example.model.Person;
 import java.util.ArrayList;
 
 public class PersonEnrollment {
-    private ArrayList<Person> persons = new ArrayList();
+    private ArrayList<Person> personArrayList = new ArrayList();
 
     //Create
     public void addPerson(Person person){
-        persons.add(person);
+        personArrayList.add(person);
     }
 
     //Read
     public void displayAll(){
-        System.out.println(persons);
+        System.out.println(personArrayList);
     }
 
 
     //Update
     public void updatePerson(Person person){
-     for(int i = 0; i < persons.size(); i++){
-         if(persons.get(i).getName().equals(person.getName())){
-             persons.set(i, person);
+     for(int i = 0; i < personArrayList.size(); i++){
+         if(personArrayList.get(i).getPersonID() == (person.getPersonID())){
+             personArrayList.set(i, person);
          }
      }
     }
 
     //Remove
-
-
-    @Override
-    public String toString() {
-        return "PersonEnrollment{" +
-                "persons=" + persons +
-                '}';
+    public String delete(Person person) {
+        for (int i = 0; i < personArrayList.size(); i++) {
+            if (personArrayList.get(i).getPersonID() == (person.getPersonID())) {
+                personArrayList.remove(i);
+                return "Successfully Deleted";
+            }
+        }
+        return "Error";
     }
+
 }
+
 

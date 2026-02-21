@@ -16,9 +16,9 @@ public class Main {
         //Newly added more efficient than cramming everything on main
 
       //Create
-      personEnrollment.addPerson(new Person("John Doe", 64));
-      personEnrollment.addPerson(new Person("Bob", 64));
-      personEnrollment.addPerson(new Person("Charlie", 64
+      personEnrollment.addPerson(new Person(1,"John Doe", 64));
+      personEnrollment.addPerson(new Person(2, "Bob", 64));
+      personEnrollment.addPerson(new Person(3, "Charlie", 64
       ));
 
       //Display
@@ -31,6 +31,11 @@ public class Main {
       enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
 
         //display
+       // enrollment.displayall();
+
+        enrollment.updateStudent(new Student("2024Jaime", "Alice", "IT2C"));
+
+
         enrollment.displayall();
 
 //     //Inefficient code below
