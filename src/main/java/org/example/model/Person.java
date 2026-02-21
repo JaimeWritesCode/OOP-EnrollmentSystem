@@ -11,6 +11,10 @@ public class Person {
         this.age = age;
     }
 
+    public Person(int PersonID){
+        this.PersonID = PersonID;
+    }
+
     public int getPersonID() {
         return PersonID;
     }

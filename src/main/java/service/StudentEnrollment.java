@@ -19,8 +19,9 @@ public class StudentEnrollment {
     //update
     public void updateStudent(Student student){
     for(int i = 0; i < students.size(); i++){
-        if(students.get(i).getstudentName().equals(student.getstudentName())){
+        if(students.get(i).getstudentID().equals(student.getstudentID())){
             students.set(i, student);
+            break;
         }
     }
     }

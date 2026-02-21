@@ -21,22 +21,27 @@ public class Main {
       personEnrollment.addPerson(new Person(3, "Charlie", 64
       ));
 
-      //Display
+//        enrollment.addStudent(new Student("2024KL5", "Name", "IT2C"));
+//        enrollment.addStudent(new Student("2024PH9", "Alex", "IT2B"));
+//        enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
+
+      //Read
       personEnrollment.displayAll();
 
+        //Update
 
-      //Create
-        enrollment.addStudent(new Student("2024KL5", "Name", "IT2C"));
-        enrollment.addStudent(new Student("2024PH9", "Alex", "IT2B"));
-      enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
+        personEnrollment.updatePerson(new Person(1, "David", 56)); //Step 1
+        personEnrollment.displayAll();
 
-        //display
-       // enrollment.displayall();
+//        enrollment.updateStudent(new Student("2024Jaime", "Alice", "IT2C"));
+//
+//        enrollment.displayall();
 
-        enrollment.updateStudent(new Student("2024Jaime", "Alice", "IT2C"));
+        //Delete
+        personEnrollment.delete(new Person(1));
+        personEnrollment.displayAll();
 
 
-        enrollment.displayall();
 
 //     //Inefficient code below
 //      System.out.println("----------------------------");
