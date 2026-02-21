@@ -1,4 +1,4 @@
-package org.example;
+package org.example.model;
 
 public class Student {
     private String studentID;
@@ -48,13 +48,13 @@ public class Student {
         System.out.println();
     }
 
-//    @Override
-//    public String toString() {
-//        return "Student{" +
-//                "studentID='" + studentID + '\'' +
-//                ", studentName='" + studentName + '\'' +
-//                ", program='" + program + '\'' +
-//                '}';
-//    }
+    @Override
+    public String toString() {
+        return "Student{" +
+                "studentID='" + studentID + '\'' +
+                ", studentName='" + studentName + '\'' +
+                ", program='" + program + '\'' +
+                '}';
+    }
 
 }

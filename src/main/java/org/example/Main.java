@@ -1,60 +1,60 @@
 package org.example;
+import org.example.model.Person;
+import org.example.model.Student;
+import service.Instructor;
+import service.PersonEnrollment;
+import service.StudentEnrollment;
+
 import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
-      ArrayList<Person> persons = new ArrayList();
+        PersonEnrollment personEnrollment = new PersonEnrollment(); //calls the array list in service package
       ArrayList<Instructor> instructors = new ArrayList();
+        StudentEnrollment enrollment = new StudentEnrollment();
+
+        //Newly added more efficient than cramming everything on main
 
       //Create
-      Person p1 = new Person("John Doe", 64);
-      Person p2 = new Person("Bob", 88);
+      personEnrollment.addPerson(new Person("John Doe", 64));
+      personEnrollment.addPerson(new Person("Bob", 64));
+      personEnrollment.addPerson(new Person("Charlie", 64
+      ));
 
-      persons.add(p1);
-      persons.add(p2);
-      persons.add(new Person("Charlie", 90));
+      //Display
+      personEnrollment.displayAll();
 
-      //Read
-      System.out.println(persons.get(0).getName());
-      System.out.println(persons.get(0).getAge());
-      System.out.println(persons.get(1).getName());
-      System.out.println(persons.get(1).getAge());
-
-      //Update
-      persons.get(0).setAge(45);
-
-      System.out.println(persons.get(0).getAge());
-
-      //Remove or delete
-      persons.remove(0);
-
-      System.out.println(persons.get(0).getName());
 
       //Create
-      persons.add(new Person("Template", 75));
+        enrollment.addStudent(new Student("2024KL5", "Name", "IT2C"));
+        enrollment.addStudent(new Student("2024PH9", "Alex", "IT2B"));
+      enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
 
-      //Read
-      System.out.println(persons.get(2).getName());
-      System.out.println(persons.get(2).getAge());
+        //display
+        enrollment.displayall();
 
-      //Update
-      persons.get(2).setAge(21);
-
-      System.out.println(persons.get(2).getName());
-      System.out.println(persons.get(2).getAge());
-
-
-      System.out.println("----------------------------");
-      //create
-     Instructor pf1 = new Instructor("Miguel", 45);
-
-     instructors.add(pf1);
-     //instructors.add(new Instructor(""));
-
-     //Read
-
-      System.out.println("Instructor name: " + instructors.get(0).getInstructorName());
-      System.out.println("Instructor age: " + instructors.get(0).getInstructorAge());
+//     //Inefficient code below
+//      System.out.println("----------------------------");
+//      //create
+//     Instructor pf1 = new Instructor("Miguel", 45);
+//     Instructor pf2 = new Instructor("Mike", 50);
+//
+//     instructors.add(pf1);
+//     instructors.add(pf2);
+//     instructors.add(new Instructor("Charlie", 55));
+//
+//     //Read
+//
+//      System.out.println("Instructor name: " + instructors.get(0).getInstructorName());
+//      System.out.println("Instructor age: " + instructors.get(0).getInstructorAge());
+//
+//        System.out.println("Instructor name: " + instructors.get(1).getInstructorName());
+//        System.out.println("Instructor age: " + instructors.get(1).getInstructorAge());
+//
+//        instructors.remove(1);
+//
+//        System.out.println("Instructor name: " + instructors.get(1).getInstructorName());
+//        System.out.println("Instructor age: " + instructors.get(1).getInstructorAge());
 
 //      Student student = new Student();
 //      Course course = new Course();
