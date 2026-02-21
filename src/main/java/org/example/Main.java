@@ -21,9 +21,9 @@ public class Main {
       personEnrollment.addPerson(new Person(3, "Charlie", 64
       ));
 
-//        enrollment.addStudent(new Student("2024KL5", "Name", "IT2C"));
-//        enrollment.addStudent(new Student("2024PH9", "Alex", "IT2B"));
-//        enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
+        enrollment.addStudent(new Student("2024KL5", "Name", "IT2C"));
+        enrollment.addStudent(new Student("2024PH9", "Alex", "IT2B"));
+        enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
 
       //Read
       personEnrollment.displayAll();
@@ -33,9 +33,9 @@ public class Main {
         personEnrollment.updatePerson(new Person(1, "David", 56)); //Step 1
         personEnrollment.displayAll();
 
-//        enrollment.updateStudent(new Student("2024Jaime", "Alice", "IT2C"));
-//
-//        enrollment.displayall();
+        enrollment.updateStudent(new Student("2024Jaime", "Alice", "IT2C"));
+
+        enrollment.displayall();
 
         //Delete
         personEnrollment.delete(new Person(1));
