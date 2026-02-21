@@ -25,7 +25,7 @@ public class Main {
 
       System.out.println(persons.get(0).getAge());
 
-      //Remove
+      //Remove or delete
       persons.remove(0);
 
       System.out.println(persons.get(0).getName());
@@ -46,9 +46,9 @@ public class Main {
 
       System.out.println("----------------------------");
       //create
-     Instructor batch1 = new Instructor("Miguel", 45);
+     Instructor pf1 = new Instructor("Miguel", 45);
 
-     instructors.add(batch1);
+     instructors.add(pf1);
      //instructors.add(new Instructor(""));
 
      //Read
