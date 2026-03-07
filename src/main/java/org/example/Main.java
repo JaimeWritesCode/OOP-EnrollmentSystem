@@ -1,120 +1,50 @@
 package org.example;
-import org.example.model.Person;
-import org.example.model.Student;
-import service.Instructor;
-import service.PersonEnrollment;
-import service.StudentEnrollment;
+import org.example.model.*;
+//import service.Instructor;
+//import service.PersonEnrollment;
+//import service.StudentEnrollment;
 
 import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
-        PersonEnrollment personEnrollment = new PersonEnrollment(); //calls the array list in service package
-      ArrayList<Instructor> instructors = new ArrayList();
-        StudentEnrollment enrollment = new StudentEnrollment();
+      Course course = new Course();
 
-        //Newly added more efficient than cramming everything on main
+      Student student1 = new Student();
+      System.out.println("-------Students-------");
+      student1.setID(2024373521);
+      student1.setName("Jaime Palacio");
+      student1.setCourse("BSIT");
+      System.out.print("Student ID: " + student1.getID());
+      System.out.print("\nStudent Name: " + student1.getName());
+      System.out.print("\nStudent Program: " + student1.getCourse());
 
-      //Create
-      personEnrollment.addPerson(new Person(1,"John Doe", 64));
-      personEnrollment.addPerson(new Person(2, "Bob", 64));
-      personEnrollment.addPerson(new Person(3, "Charlie", 64
-      ));
+      System.out.println("\n");
+      Student student2 = new Student();
+      student2.setID(2024373521);
+      student2.setName("Carl Maverick");
+      student2.setCourse("Nursing");
+      System.out.print("Student ID: " + student2.getID());
+      System.out.print("\nStudent Name: " + student2.getName());
+      System.out.print("\nStudent Program: " + student2.getCourse());
 
-        enrollment.addStudent(new Student("2024KL5", "Name", "IT2C"));
-        enrollment.addStudent(new Student("2024PH9", "Alex", "IT2B"));
-        enrollment.addStudent(new Student("2024KL5", "Alice", "IT2C"));
+      System.out.println("\n");
+      Student student3 = new Student();
+      student3.setID(2024373521);
+      student3.setName("Dan Middleton");
+      student3.setCourse("Accountancy");
+      System.out.print("Student ID: " + student3.getID());
+      System.out.print("\nStudent Name: " + student3.getName());
+      System.out.print("\nStudent Program: " + student3.getCourse());
 
-      //Read
-      personEnrollment.displayAll();
-
-        //Update
-
-        personEnrollment.updatePerson(new Person(1, "David", 56)); //Step 1
-        personEnrollment.displayAll();
-
-        enrollment.updateStudent(new Student("2024Jaime", "Alice", "IT2C"));
-
-        enrollment.displayall();
-
-        //Delete
-        personEnrollment.delete(new Person(1));
-        personEnrollment.displayAll();
-
-
-
-//     //Inefficient code below
-//      System.out.println("----------------------------");
-//      //create
-//     Instructor pf1 = new Instructor("Miguel", 45);
-//     Instructor pf2 = new Instructor("Mike", 50);
-//
-//     instructors.add(pf1);
-//     instructors.add(pf2);
-//     instructors.add(new Instructor("Charlie", 55));
-//
-//     //Read
-//
-//      System.out.println("Instructor name: " + instructors.get(0).getInstructorName());
-//      System.out.println("Instructor age: " + instructors.get(0).getInstructorAge());
-//
-//        System.out.println("Instructor name: " + instructors.get(1).getInstructorName());
-//        System.out.println("Instructor age: " + instructors.get(1).getInstructorAge());
-//
-//        instructors.remove(1);
-//
-//        System.out.println("Instructor name: " + instructors.get(1).getInstructorName());
-//        System.out.println("Instructor age: " + instructors.get(1).getInstructorAge());
-
-//      Student student = new Student();
-//      Course course = new Course();
-//
-//      student.setstudentID("2024KLpq1");
-//      student.setstudentName("John Wick");
-//      student.setprogram("Information Technology");
-//
-////        System.out.println("Student ID: " + student.getstudentID());
-////        System.out.println("Student Name: " + student.getstudentName());
-////        System.out.println("Student Program: " + student.getprogram());
-////        System.out.println();
-//
-//
-//
-//        course.setcourseID("1101");
-//        course.setcourseName("Inteprog");
-//        course.setprogram("Information Technology");
-//
-//        System.out.println("Course ID: " + course.getcourseID());
-//        System.out.println("Course Name: " + course.getcourseName());
-//        System.out.println("Program: " + course.getprogram());
-//        System.out.println();
-//
-//        student.setstudentID("2024EZpq2");
-//        student.setstudentName("John Doe");
-//        student.setprogram("Information Technology");
-//
-////        System.out.println("Student ID: " + student.getstudentID());
-////        System.out.println("Student Name: " + student.getstudentName());
-////        System.out.println("Student Program: " + student.getprogram());
-////        System.out.println();
-//
-//        course.setcourseID("1202");
-//        course.setcourseName("Inteprog");
-//        course.setprogram("Information Technology");
-//
-//        System.out.println("Course ID: " + course.getcourseID());
-//        System.out.println("Course Name: " + course.getcourseName());
-//        System.out.println("Program: " + course.getprogram());
-//        System.out.println();
-//
-//        Student student2 = new Student();
-//        student2.setstudentID("2025AK47");
-//        student2.setstudentName("Kairi");
-//        student2.setprogram("Psychology");
-//
-//      student.display();
-//      student2.display();
-
+      Instructor instructor1 = new Instructor();
+      System.out.println("-------Instructors-------");
+      instructor1.setID(2024515521);
+      instructor1.setName("Miguel");
+      instructor1.setCourse("CS");
+      System.out.print("Instructor ID: " + instructor1.getID());
+      System.out.print("\nInstructor Name: " + instructor1.getName());
+      System.out.print("\nInstructor Program: " + instructor1.getCourse());
 
     }
 }

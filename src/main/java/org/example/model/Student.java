@@ -1,60 +1,20 @@
 package org.example.model;
 
 public class Student extends Person{
-    private String studentID;
-    private String studentName;
-    private String program;
 
     public Student(){
-
+        this(0, "Uknown");
     }
 
-    //getter
-    public String getstudentName(){
-   return studentName;
+    public void displayID(){
+        System.out.println(super.getID());
     }
 
-    //setter
-    public void setstudentName(String name){
-        this.studentName = name;
+    public void displayName(){
+        System.out.println(super.getName());
     }
 
-    public String getstudentID(){
-        return studentID;
+    public Student(int ID, String name){
+        super(ID, name);
     }
-
-    public void setstudentID(String studentID){
-        this.studentID = studentID;
-    }
-
-    public String getprogram(){
-        return program;
-    }
-
-    public void setprogram(String program){
-        this.program = program;
-    }
-
-    public Student(String studentID, String studentName, String program){
-        this.studentID = studentID;
-        this.studentName = studentName;
-        this.program = program;
-    }
-
-    public void display(){
-        System.out.println("Student ID: " + getstudentID());
-        System.out.println("Student name:" + getstudentName());
-        System.out.println("Student program:" + getprogram());
-        System.out.println();
-    }
-
-    @Override
-    public String toString() {
-        return "Student{" +
-                "studentID='" + studentID + '\'' +
-                ", studentName='" + studentName + '\'' +
-                ", program='" + program + '\'' +
-                '}';
-    }
-
 }

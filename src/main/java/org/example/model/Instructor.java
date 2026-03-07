@@ -2,11 +2,21 @@ package org.example.model;
 
 public class Instructor extends Person{
 
-    public Instructor(){
-
+    public Instructor(int ID, String name){
+        super(ID, name);
     }
 
-    public void displayID
+    public void displayID(){
+        System.out.println(super.getID());
+    }
+
+    public void displayName(){
+        System.out.println(super.getName());
+    }
+
+    public void displayCourse(){
+        System.out.println(super.getCourse());
+    }
 
 
 }

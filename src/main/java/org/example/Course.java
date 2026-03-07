@@ -1,6 +1,6 @@
 package org.example;
 
-public class Course extends Person{
+public class Course {
     private String courseID;
     private String courseName;
     private String program;
@@ -32,21 +32,5 @@ public class Course extends Person{
     public void setprogram(String program){
         this.program = program;
     }
-
-    @Override
-    public String toString() {
-        return "Course{" +
-                "courseID='" + courseID + '\'' +
-                ", courseName='" + courseName + '\'' +
-                ", program='" + program + '\'' +
-                '}';
-    }
-
-//    public void display(){
-//        System.out.printf("Course ID: %s \n", courseID);
-//        System.out.printf("Course name: %s \n", courseName);
-//        System.out.printf("Program: %s \n", program);
-//    }
-
 
 }
