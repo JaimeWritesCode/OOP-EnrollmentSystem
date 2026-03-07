@@ -1,5 +1,6 @@
 package org.example;
 import org.example.model.*;
+import service.StudentEnrollment;
 //import service.Instructor;
 //import service.PersonEnrollment;
 //import service.StudentEnrollment;
@@ -9,6 +10,7 @@ import java.util.ArrayList;
 public class Main {
     public static void main(String[] args) {
       Course course = new Course();
+      StudentEnrollment studentEnrollment = new StudentEnrollment();
 
       Student student1 = new Student();
       System.out.println("-------Students-------");
@@ -35,16 +37,36 @@ public class Main {
       student3.setCourse("Accountancy");
       System.out.print("Student ID: " + student3.getID());
       System.out.print("\nStudent Name: " + student3.getName());
-      System.out.print("\nStudent Program: " + student3.getCourse());
+      System.out.print("\nStudent Program: " + student3.getCourse() +"\n");
 
-//      Instructor instructor1 = new Instructor();
-//      System.out.println("-------Instructors-------");
-//      instructor1.setID(2024515521);
-//      instructor1.setName("Miguel");
-//      instructor1.setCourse("CS");
-//      System.out.print("Instructor ID: " + instructor1.getID());
-//      System.out.print("\nInstructor Name: " + instructor1.getName());
-//      System.out.print("\nInstructor Program: " + instructor1.getCourse());
+      //Instructors
 
+      Instructor instructor1 = new Instructor();
+      System.out.println("\n-------Instructors-------");
+      instructor1.setID(2024515521);
+      instructor1.setName("Miguel Mercado");
+      instructor1.setCourse("Nursing");
+      System.out.print("Instructor ID: " + instructor1.getID());
+      System.out.print("\nInstructor Name: " + instructor1.getName());
+      System.out.print("\nInstructor Program: " + instructor1.getCourse());
+
+      System.out.println("\n");
+      Instructor instructor2 = new Instructor();
+      instructor2.setID(2023123456);
+      instructor2.setName("John Legend");
+      instructor2.setCourse("Nursing");
+      System.out.print("Instructor ID: " + instructor2.getID());
+      System.out.print("\nInstructor Name: " + instructor2.getName());
+      System.out.print("\nInstructor Program: " + instructor2.getCourse());
+
+
+      System.out.println("\n");
+      Instructor instructor3 = new Instructor();
+      instructor3.setID(2022245098);
+      instructor3.setName("Pristine Lebanon");
+      instructor3.setCourse("Accountancy");
+      System.out.print("Instructor ID: " + instructor3.getID());
+      System.out.print("\nInstructor Name: " + instructor3.getName());
+      System.out.print("\nInstructor Program: " + instructor3.getCourse());
     }
 }

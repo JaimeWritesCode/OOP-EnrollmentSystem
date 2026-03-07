@@ -4,5 +4,7 @@
 
 **Program**: Information Technology
 
+**Branch: Inheritance GT**
+
 1.**Description**
-![scan.png](src/main/resources/images/scan.png)
+![scan.png](![inheritance.png](src%2Fmain%2Fresources%2Fimages%2Finheritance.png))

@@ -6,6 +6,10 @@ public class Instructor extends Person{
         super(ID, name);
     }
 
+    public Instructor() {
+
+    }
+
     public void displayID(){
         System.out.println(super.getID());
     }

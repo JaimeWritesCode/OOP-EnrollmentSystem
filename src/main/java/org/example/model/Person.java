@@ -41,6 +41,5 @@ public class Person {
     public void setCourse(String course){
         this.course = course;
     }
-
 }
 
