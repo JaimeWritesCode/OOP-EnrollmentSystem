@@ -1,6 +1,6 @@
 package org.example.model;
 
-public class Student {
+public class Student extends Person{
     private String studentID;
     private String studentName;
     private String program;

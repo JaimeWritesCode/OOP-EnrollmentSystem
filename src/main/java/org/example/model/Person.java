@@ -1,26 +1,26 @@
 package org.example.model;
 
 public class Person {
-    private int PersonID;
+    private int ID;
     private String name;
     private int age;
 
     public Person(int PersonID, String name, int age){
-        this.PersonID = PersonID;
+        this.ID = PersonID;
         this.name = name;
         this.age = age;
     }
 
     public Person(int PersonID){
-        this.PersonID = PersonID;
+        this.ID = PersonID;
     }
 
     public int getPersonID() {
-        return PersonID;
+        return ID;
     }
 
     public void setPersonID(int personID) {
-        PersonID = personID;
+        ID = personID;
     }
 
     public String getName(){
