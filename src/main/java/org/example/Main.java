@@ -37,14 +37,14 @@ public class Main {
       System.out.print("\nStudent Name: " + student3.getName());
       System.out.print("\nStudent Program: " + student3.getCourse());
 
-      Instructor instructor1 = new Instructor();
-      System.out.println("-------Instructors-------");
-      instructor1.setID(2024515521);
-      instructor1.setName("Miguel");
-      instructor1.setCourse("CS");
-      System.out.print("Instructor ID: " + instructor1.getID());
-      System.out.print("\nInstructor Name: " + instructor1.getName());
-      System.out.print("\nInstructor Program: " + instructor1.getCourse());
+//      Instructor instructor1 = new Instructor();
+//      System.out.println("-------Instructors-------");
+//      instructor1.setID(2024515521);
+//      instructor1.setName("Miguel");
+//      instructor1.setCourse("CS");
+//      System.out.print("Instructor ID: " + instructor1.getID());
+//      System.out.print("\nInstructor Name: " + instructor1.getName());
+//      System.out.print("\nInstructor Program: " + instructor1.getCourse());
 
     }
 }
