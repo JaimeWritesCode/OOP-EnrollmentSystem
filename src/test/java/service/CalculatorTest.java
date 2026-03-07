@@ -1,12 +1,20 @@
 package service;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class CalculatorTest {
+  private  Calculator calculator = new Calculator();
+
+
+  @BeforeEach
+  void setup(){
+    calculator = new Calculator();
+  }
   @Test
     void shouldAddTwoNumbers(){
       //Arrange
-      Calculator calculator = new Calculator();
+     // Calculator calculator = new Calculator();
 
       //Act
       calculator.add(10,5);
@@ -18,37 +26,37 @@ class CalculatorTest {
   @Test
   void shouldSubtractTwoNumbers(){
     //Arrange
-    Calculator calculator = new Calculator();
+   // Calculator calculator = new Calculator();
 
     //Act
     calculator.subtraction(10, 5);
 
     //Assert
-     assertEquals(8,calculator.getAnswer());
+     assertEquals(5,calculator.getAnswer());
   }
 
   @Test
   void shouldMultiplyTwoNumbers(){
     //Arrange
-    Calculator calculator = new Calculator();
+    //Calculator calculator = new Calculator();
 
     //Act
     calculator.multiplication(10, 5);
 
     //Assert
-    assertEquals(8,calculator.getAnswer());
+    assertEquals(50,calculator.getAnswer());
   }
 
   @Test
   void shouldDivideTwoNumbers(){
     //Arrange
-    Calculator calculator = new Calculator();
+    //Calculator calculator = new Calculator();
 
     //Act
-    calculator.division(10, 5);
+    calculator.division(10, 2);
 
     //Assert
-    assertEquals(8,calculator.getAnswer());
+    assertEquals(5,calculator.getAnswer());
   }
 
 
