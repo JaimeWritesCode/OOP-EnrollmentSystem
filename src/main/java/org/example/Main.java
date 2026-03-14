@@ -1,6 +1,7 @@
 package org.example;
 import org.example.model.*;
 import service.StudentEnrollment;
+import service.TuitionFeePayment;
 //import service.Instructor;
 //import service.PersonEnrollment;
 //import service.StudentEnrollment;
@@ -11,6 +12,12 @@ public class Main {
     public static void main(String[] args) {
       Course course = new Course();
       StudentEnrollment studentEnrollment = new StudentEnrollment();
+      TuitionFeePayment tuitionFeePayment = new TuitionFeePayment();
+
+      System.out.println("Total tuition: " + tuitionFeePayment.calculateTuitionFee(3, 0.10));
+      tuitionFeePayment.makePayment(1000);
+      System.out.println("Transaction status: " + tuitionFeePayment.isFullyPaid());
+      System.out.println("Remaining balance: " + tuitionFeePayment.getRemainingBalance());
 
       Student student1 = new Student();
       System.out.println("-------Students-------");

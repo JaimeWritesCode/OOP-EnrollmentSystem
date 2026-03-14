@@ -16,6 +16,9 @@ public class StudentEnrollment {
         System.out.println(students);
     }
 
+    void updateStudent(){
+
+    }
     //update
     public void updateStudent(Student student){
     for(int i = 0; i < students.size(); i++){
