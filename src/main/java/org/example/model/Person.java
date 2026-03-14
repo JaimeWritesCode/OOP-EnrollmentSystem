@@ -1,9 +1,12 @@
 package org.example.model;
 
-public class Person {
-    private int ID;
+public abstract class Person {
+    private String ID;
     private String name;
     private String course;
+
+
+    public abstract void mainTask();
 
 
     public Person(int ID, String name){
@@ -18,11 +21,11 @@ public class Person {
 
     }
 
-    public int getID() {
+    public String getPersonID() {
         return ID;
     }
 
-    public void setID(int ID) {
+    public void setPersonID(String ID) {
         this.ID = ID;
     }
 
@@ -30,7 +33,7 @@ public class Person {
         return name;
     }
 
-    public void setName(String name){
+    public void setPersonName(String name){
         this.name = name;
     }
 

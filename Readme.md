@@ -7,4 +7,4 @@
 **Branch: Inheritance GT**
 
 1.**Description**
-![inheritance.png](src%2Fmain%2Fresources%2Fimages%2Finheritance.png)
+![Abstraction.png](src%2Fmain%2Fresources%2Fimages%2FAbstraction.png)

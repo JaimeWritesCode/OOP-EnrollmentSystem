@@ -22,7 +22,7 @@ public class StudentEnrollment {
     //update
     public void updateStudent(Student student){
     for(int i = 0; i < students.size(); i++){
-        if(students.get(i).getID() == (student.getID())){
+        if(students.get(i).getPersonID() == (student.getPersonID())){
             students.set(i, student);
             break;
         }
