@@ -7,11 +7,12 @@ public class TuitionFeePayment {
     private double totalTuition;
 
     public double calculateTuitionFee(int units, double discountRate){
-        if(discountRate != 0){
-            totalTuition = totalTuition - (totalTuition + PRICE_PER_UNIT);
-        }
+       totalTuition = units * PRICE_PER_UNIT;
 
-        return totalTuition;
+       if(discountRate != 0){
+           totalTuition = totalTuition - (totalTuition * discountRate);
+       }
+       return totalTuition;
     }
 
     public void makePayment(double amount){

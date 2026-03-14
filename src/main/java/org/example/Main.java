@@ -14,10 +14,10 @@ public class Main {
       StudentEnrollment studentEnrollment = new StudentEnrollment();
       TuitionFeePayment tuitionFeePayment = new TuitionFeePayment();
 
-      System.out.println("Total tuition: " + tuitionFeePayment.calculateTuitionFee(3, 0.10));
-      tuitionFeePayment.makePayment(1000);
-      System.out.println("Transaction status: " + tuitionFeePayment.isFullyPaid());
+      System.out.println("Total tuition price: " + tuitionFeePayment.calculateTuitionFee(3, 0.10));
+      tuitionFeePayment.makePayment(2700);
       System.out.println("Remaining balance: " + tuitionFeePayment.getRemainingBalance());
+      System.out.println("Transaction status: " + tuitionFeePayment.isFullyPaid());
 
       Student student1 = new Student();
       System.out.println("-------Students-------");
