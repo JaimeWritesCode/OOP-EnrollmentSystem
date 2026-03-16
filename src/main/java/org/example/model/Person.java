@@ -8,6 +8,11 @@ public abstract class Person {
 
     public abstract void mainTask();
 
+    public Person(String ID, String name, String course){
+        this.ID = ID;
+        this.name = name;
+        this.course = course;
+    }
 
     public Person(int ID, String name){
 
