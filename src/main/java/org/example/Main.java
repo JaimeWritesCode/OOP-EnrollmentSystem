@@ -38,8 +38,13 @@ public class Main {
       CourseRegistration courseRegistration = new CourseRegistration();
       StudentRegistration studentRegistration = new StudentRegistrationImpl();
 
+
+
       Student s2 = new Student(2024373884, "Imase", 24);
       CampusRegistrar campusRegistrar = new CampusRegistrar(studentRegistration);
+
+      studentRegistration.saveStudent(s1);
+      studentRegistration.saveStudent(s2);
 
     campusRegistrar.displAllStudent();
 
