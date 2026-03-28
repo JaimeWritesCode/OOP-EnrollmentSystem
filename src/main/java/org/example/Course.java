@@ -9,6 +9,12 @@ public class Course {
 
     }
 
+    public Course(String courseID, String courseName, String program){
+        this.courseID = courseID;
+        this.courseName = courseName;
+        this.program = program;
+    }
+
     public String getcourseID(){
         return courseID;
     }
@@ -33,4 +39,18 @@ public class Course {
         this.program = program;
     }
 
+    public void displayCourse() {
+        System.out.println("Course ID: " + courseID);
+        System.out.println("Course Name: " + courseName);
+        System.out.println("Program: " + program);
+    }
+
+    @Override
+    public String toString() {
+        return "Course{" +
+                "courseID='" + courseID + '\'' +
+                ", courseName='" + courseName + '\'' +
+                ", program='" + program + '\'' +
+                '}';
+    }
 }

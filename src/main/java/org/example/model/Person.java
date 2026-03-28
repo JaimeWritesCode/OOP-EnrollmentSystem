@@ -4,14 +4,16 @@ public abstract class Person {
     private String ID;
     private String name;
     private String course;
+    private int age;
 
 
     public abstract void mainTask();
 
-    public Person(String ID, String name, String course){
+    public Person(String ID, String name, String course, int age){
         this.ID = ID;
         this.name = name;
         this.course = course;
+        this.age = age;
     }
 
     public Person(int ID, String name){
@@ -49,5 +51,7 @@ public abstract class Person {
     public void setCourse(String course){
         this.course = course;
     }
+
+
 }
 
