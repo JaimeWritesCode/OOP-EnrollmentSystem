@@ -1,4 +1,4 @@
-package service;
+package org.example.service;
 import org.example.model.Person;
 import org.example.model.Student;
 

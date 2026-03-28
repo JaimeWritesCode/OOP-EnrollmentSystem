@@ -1,4 +1,4 @@
-package service;
+package org.example.service;
 
 public class TuitionFeePayment {
     private final double PRICE_PER_UNIT = 1000.00;

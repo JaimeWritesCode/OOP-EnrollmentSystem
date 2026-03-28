@@ -1,5 +1,4 @@
 package org.example.model;
-import org.example.Course;
 
 
 import java.util.List;

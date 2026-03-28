@@ -1,5 +1,6 @@
 package service;
 
+import org.example.service.TuitionFeePayment;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -7,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*; //Test with covers checks the percentage of the code working
 
 class TuitionFeePaymentTest {
-    private TuitionFeePayment  tuitionFeePayment;
+    private TuitionFeePayment tuitionFeePayment;
 
     @BeforeEach
     void setup(){
