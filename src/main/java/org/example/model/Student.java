@@ -2,29 +2,17 @@ package org.example.model;
 
 public class Student extends Person {
 
-    private int age;
-
     @Override
     public void mainTask() {
         System.out.println("Main task: To go school and learn.");
     }
 
     public Student() {
-        this(0, "Unknown", 0);
+        this("Null", "Unknown", 0);
     }
 
-    public Student(int ID, String name, int age) {
-        super(ID, name);
-        this.age = age;
-    }
-
-    // Getters and setters
-    public int getAge() {
-        return age;
-    }
-
-    public void setAge(int age) {
-        this.age = age;
+    public Student(String ID, String name, int age) {
+        super(ID, name, age);
     }
 
     // Display methods
@@ -39,6 +27,6 @@ public class Student extends Person {
     // Override toString
     @Override
     public String toString() {
-        return "Student [ID=" + super.getPersonID() + ", Name=" + super.getName() + ", Age=" + age + "]";
+        return "Student [ID=" + super.getPersonID() + ", Name=" + super.getName() + ", Age=" + super.getAge() + "]";
     }
 }

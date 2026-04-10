@@ -16,8 +16,10 @@ public abstract class Person {
         this.age = age;
     }
 
-    public Person(int ID, String name){
-
+    public Person(String ID, String name, int age){
+        this.ID = ID;
+        this.name = name;
+        this.age = age;
     }
 
     public Person(String course){
@@ -50,6 +52,14 @@ public abstract class Person {
 
     public void setCourse(String course){
         this.course = course;
+    }
+
+    public int getAge(){
+        return age;
+    }
+
+    public void setAge(int age){
+        this.age = age;
     }
 
 

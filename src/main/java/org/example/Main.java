@@ -10,16 +10,16 @@ import java.util.*;
 public class Main {
     public static void main(String[] args) {
 
-
       Course c1 = new Course("2022555666", "Information Management", "BS Information Management");
       List<Course> courses = new ArrayList<>();
 
       courses.add(c1);
 
-      Student s1 = new Student(2022111333, "Jaime", 21);
+
+      Student s1 = new Student("2022111333", "Jaime", 21);
       List<Student> students = new ArrayList<>();
 
-        Instructor instructor = new Instructor(2022111333, "Jaime", courses, students);
+        Instructor instructor = new Instructor("2022111333", "Jaime", courses, students, 30);
       students.add(s1);
 
       System.out.println(instructor.displayCourseList());
@@ -40,7 +40,7 @@ public class Main {
 
 
 
-      Student s2 = new Student(2024373884, "Imase", 24);
+      Student s2 = new Student("2024373884", "Imase", 24);
       CampusRegistrar campusRegistrar = new CampusRegistrar(studentRegistration);
 
       studentRegistration.saveStudent(s1);

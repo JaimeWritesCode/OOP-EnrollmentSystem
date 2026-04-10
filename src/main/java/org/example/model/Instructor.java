@@ -14,8 +14,8 @@ public class Instructor extends Person{
         System.out.println("Main task: to teach.");
     }
 
-    public Instructor(int ID, String name, List<Course> courseList, List<Student> students) {
-        super(ID, name);
+    public Instructor(String ID, String name, List<Course> courseList, List<Student> students, int age) {
+        super(ID, name,age);
         this.courseList = courseList;
         this.students = students;
     }
