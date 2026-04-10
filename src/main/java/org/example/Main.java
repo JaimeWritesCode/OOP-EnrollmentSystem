@@ -50,6 +50,35 @@ public class Main {
 
     campusRegistrar.displAllStudent();
 
+      System.out.println("=====Scanner=====");
+
+      Scanner input = new Scanner(System.in);
+
+      System.out.println("Options");
+      System.out.println("1 - Add a single student");
+
+      System.out.print("Input option: ");
+      String option = input.nextLine();
+
+      switch(option){
+        case "1":
+          StudentRegistration newStudentRegistration = new StudentRegistrationImpl();
+
+          System.out.print("Input student ID: ");
+          String studentID = input.nextLine();
+
+          System.out.print("Input student name: ");
+          String studentName = input.nextLine();
+
+          System.out.print("Input student age: ");
+          int studentAge = input.nextInt();
+
+          Student newStudent = new Student(studentID, studentName, studentAge);
+          studentRegistration.saveStudent(newStudent);
+
+          campusRegistrar.displAllStudent();
+      }
+
     }
 
     //Turn everything into campus registrar ex CampusRegistrar.saveCourse(new Course());
