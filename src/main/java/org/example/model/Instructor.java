@@ -40,6 +40,10 @@ public class Instructor extends Person{
         System.out.println(super.getName());
     }
 
+    public String getName(String name){
+        return name;
+    }
+
     public void displayCourse(){
         System.out.println(super.getCourse());
     }

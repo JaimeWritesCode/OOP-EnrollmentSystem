@@ -19,14 +19,16 @@ public class Main {
       Student s1 = new Student("2022111333", "Jaime", 21);
       List<Student> students = new ArrayList<>();
 
-        Instructor instructor = new Instructor("2022111333", "Jaime", courses, students, 30);
+        Instructor instructor = new Instructor("2022111333", "Neon", courses, students, 30);
+
+      System.out.println(instructor.getName());
+
       students.add(s1);
 
       System.out.println(instructor.displayCourseList());
         System.out.println(instructor.displayStudentList());
 
       System.out.println("===============Starting point===========================");
-      //Aryll code
       Student student = new Student();
       System.out.print("Student ");
       student.mainTask();
